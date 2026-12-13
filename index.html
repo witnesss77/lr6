@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>лр6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Лабораторная работа №6 — Основы JavaScript</h1>
+
+    <section class="card">
+      <h2>1. Возведение в степень: pow(x, n)</h2>
+      <div class="controls">
+        <label>x: <input id="pow-x" type="number" value="2"></label>
+        <label>n (натуральное): <input id="pow-n" type="number" min="1" value="5"></label>
+        <button id="btn-pow" type="button">Вычислить pow</button>
+      </div>
+      <div class="result" id="res-pow"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Наибольший общий делитель: gcd(a, b)</h2>
+      <div class="controls">
+        <label>a: <input id="gcd-a" type="number" min="0" value="48"></label>
+        <label>b: <input id="gcd-b" type="number" min="0" value="18"></label>
+        <button id="btn-gcd" type="button">Вычислить gcd</button>
+      </div>
+      <div class="result" id="res-gcd"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Наименьшая цифра: minDigit(x)</h2>
+      <div class="controls">
+        <label>x (целое >= 0): <input id="min-x" type="number" min="0" value="58391"></label>
+        <button id="btn-min" type="button">Найти цифру</button>
+      </div>
+      <div class="result" id="res-min"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Склонение слов: pluralizeRecords(n)</h2>
+      <div class="controls">
+        <label>n (целое >= 0): <input id="plur-n" type="number" min="0" value="23"></label>
+        <button id="btn-plur" type="button">Сформировать строку</button>
+      </div>
+      <div class="result" id="res-plur"></div>
+    </section>
+
+    <section class="card">
+      <h2>5. Числа Фибоначчи: fibb(n)</h2>
+      <div class="controls">
+        <label>n (0..1000): <input id="fib-n" type="number" min="0" max="1000" value="10"></label>
+        <button id="btn-fib" type="button">Вычислить fibb</button>
+      </div>
+      <div class="result" id="res-fib"></div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
